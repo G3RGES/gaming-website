@@ -22,24 +22,24 @@ import WhatsNewCard from "./WhatsNewCard";
 const WhatsNewData = [
   {
     image: Game3,
-    title: "AC:Origins Lorem ipsum, dolor sit amet dolor sit amet consectetur",
+    title: "Assassin's Creed Origins — Ancient Egypt Awaits",
     description:
-      "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ratione, doloremque beatae quas officia nihil consequuntur?",
+      "Ancient Egypt, open world. Explore pyramids, tombs and the Nile as Bayek, the last Medjay, in the game that reinvented Assassin's Creed.",
     icon: <FaWindows />,
   },
   {
     image: Game2,
     title:
-      "Freedom Fighters Lorem dolor sit amet ipsum, dolor sit amet consectetur",
+      "Freedom Fighters — Take Back New York",
     description:
-      "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ratione, doloremque beatae quas officia nihil consequuntur?",
+      "A squad-based shooter where you lead a resistance through occupied New York. Recruit fighters, give orders, and take the city back block by block.",
     icon: <FaWindows />,
   },
   {
     image: Game5,
-    title: "EAFC 24 Lorem dolor sit amet ipsum, dolor sit amet consectetur",
+    title: "EAFC 24 — The World's Game, Rebuilt",
     description:
-      "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ratione, doloremque beatae quas officia nihil consequuntur?",
+      "Ultimate Team, Career Mode and VOLTA street football in EA Sports' first post-FIFA chapter.",
     icon: <LiaPlaystation />,
   },
 ];
@@ -100,7 +100,7 @@ const WhatsNew = () => {
                   Subscribe To Our Newsletter
                 </h1>
                 <p className="text-sm text-gray-500 my-2 line-clamp-2">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
+                  One email a week: new releases, hidden gems and the games actually worth your time. No spam, unsubscribe anytime.
                 </p>
                 <input
                   placeholder="Enter Your Email"

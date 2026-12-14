@@ -82,14 +82,12 @@ const RecomendedGames = () => {
                       </div>
                       <div className="">
                         <h1 className="font-semibold  ">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing
-                          elit. Quisque rhoncus semper semper. Quisque rhoncus
-                          semper semper.
+                          EAFC 24 — Ultimate Team, Career Mode and VOLTA
+                          street football in one package.
                         </h1>
                         <p className="text-sm text-white/80">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing
-                          elit. Lorem ipsum dolor sit amet, consectetur
-                          adipiscing elit.
+                          The first chapter after FIFA, and the start of a
+                          new era for football games.
                         </p>
                       </div>
                     </div>
@@ -125,7 +123,7 @@ const RecomendedGames = () => {
                       </div>
                       <div className="">
                         <h1 className="font-semibold  ">
-                          Lorem ipsum dolor sit amet, elit. dolor sit
+                          Assassin's Creed Origins — pyramids, tombs and the Nile
                         </h1>
                       </div>
                     </div>
@@ -158,7 +156,7 @@ const RecomendedGames = () => {
                       </div>
                       <div className="">
                         <h1 className="font-semibold  ">
-                          Lorem ipsum dolor sit amet, Quisque elit
+                          Call of Duty: Modern Warfare II — Task Force 141 returns
                         </h1>
                       </div>
                     </div>
