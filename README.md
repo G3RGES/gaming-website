@@ -1,8 +1,23 @@
-# React + Vite
+# GameHub — Gaming Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A gaming landing experience with bold visuals, smooth scrolling sections and a showcase of featured titles.
 
-Currently, two official plugins are available:
+**Live demo:** https://gaming-website-omega.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Hero, featured games, and community sections
+- Animated, responsive layout built for large screens and mobile
+- Icon-driven UI with React Icons
+
+## Tech Stack
+React · Vite · React Icons · CSS
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
+
+---
+
+Built by [Gerges Nashaat](https://github.com/G3RGES) · [Portfolio](https://gergesnashaat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gergesnashaat)
