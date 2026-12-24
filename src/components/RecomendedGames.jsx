@@ -123,7 +123,7 @@ const RecomendedGames = () => {
                       </div>
                       <div className="">
                         <h1 className="font-semibold  ">
-                          Assassin's Creed Origins — pyramids, tombs and the Nile
+                          Assassin&apos;s Creed Origins — pyramids, tombs and the Nile
                         </h1>
                       </div>
                     </div>

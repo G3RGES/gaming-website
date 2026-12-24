@@ -1,5 +1,3 @@
-import React from "react";
-
 // image
 import CoverImg from "../assets/hero/hero_cover.jpg";
 import HeroImg from "../assets/hero/hero_png.png";

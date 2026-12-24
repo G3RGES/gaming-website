@@ -1,4 +1,4 @@
-import React from "react";
+import PropTypes from "prop-types";
 
 const WhatsNewCard = ({ image, title, description, icon }) => {
   return (
@@ -30,6 +30,13 @@ const WhatsNewCard = ({ image, title, description, icon }) => {
       </div>
     </>
   );
+};
+
+WhatsNewCard.propTypes = {
+  image: PropTypes.string.isRequired,
+  title: PropTypes.string.isRequired,
+  description: PropTypes.string.isRequired,
+  icon: PropTypes.node.isRequired,
 };
 
 export default WhatsNewCard;
