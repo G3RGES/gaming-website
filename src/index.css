@@ -1,6 +1,28 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #12102a;
+  --color-secondary: #034694;
+  --color-tertiary: #6A7AB5;
+}
+
+/* Tailwind v3 container behavior: centered with responsive padding
+   (v4 container is uncentered/unpadded by default). */
+@utility container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+  @media (width >= 48rem) {
+    padding-inline: 3rem;
+  }
+}
+
+@layer base {
+  /* Tailwind v4 preflight no longer sets pointer cursor on buttons. */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
 
 /* special css to remove the clear part from the search input */
 [type="search"]::-webkit-search-cancel-button,

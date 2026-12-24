@@ -1,8 +1,5 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 
 // logo
-import Logo from "../assets/logo.png";
 import LogoPng from "../assets/android-chrome-192x192.png";
 
 // react-icons

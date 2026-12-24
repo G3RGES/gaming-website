@@ -1,5 +1,3 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 
 // components
 import Navbar from "./components/Navbar";

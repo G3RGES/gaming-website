@@ -1,16 +1,11 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 
 // games
 //* NOT ALL OF THEM ARE NEEDED BUT IMPORTED TO SEE WHICH FITS BEST
 import Character2 from "../assets/characters/character2.png";
 import Game3 from "../assets/game/game3.jpg";
-import Game4 from "../assets/game/game4.jpg";
 import Game5 from "../assets/game/game5.jpg";
 import Game6 from "../assets/game/game6.jpg";
 import Hero1 from "../assets/hero/hero1.jpg";
-import Hero2 from "../assets/hero/hero2.jpg";
-import Hero3 from "../assets/hero/hero3.jpg";
 import Hero4 from "../assets/hero/hero4.jpg";
 import Hero5 from "../assets/hero/hero5.jpg";
 

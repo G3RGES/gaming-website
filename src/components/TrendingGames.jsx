@@ -1,5 +1,3 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 
 // games
 import Game1 from "../assets/game/game1.jpg";

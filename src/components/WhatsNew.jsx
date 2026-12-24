@@ -1,22 +1,15 @@
-/* eslint-disable no-unused-vars */
-/* eslint-disable react/no-unescaped-entities */
-import React from "react";
 
 // icons
 import { IoLogoAndroid } from "react-icons/io";
 import { FaApple } from "react-icons/fa";
 import { FaWindows } from "react-icons/fa";
 import { LiaPlaystation } from "react-icons/lia";
-import { FaHeartbeat } from "react-icons/fa";
 import { CiHeart } from "react-icons/ci";
 
 // images
-import Game1 from "../assets/game/game2.jpg";
 import Game2 from "../assets/game/game1.jpg";
 import Game3 from "../assets/game/game3.jpg";
-import Game4 from "../assets/game/game4.jpg";
 import Game5 from "../assets/game/game5.jpg";
-import Game6 from "../assets/game/game6.jpg";
 import WhatsNewCard from "./WhatsNewCard";
 
 const WhatsNewData = [
